@@ -24,12 +24,12 @@ export default function () {
 
 
         let userregister = false;
-
+        //verify connection
         const payload = {
             username: USERNAME,
             password: PASSWORD
+            //check  connection
         };
-        //git check
 
         const params = {
             headers: {
