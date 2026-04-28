@@ -23,6 +23,7 @@ export default function () {
             username: USERNAME,
             password: PASSWORD
         };
+        //git check
 
         const params = {
             headers: {
