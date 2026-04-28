@@ -10,7 +10,12 @@ export const options = {
     duration: '5s',
     thresholds: {
         checks: ['rate>0.9'],
+        http_req_duration: ['p(95)<1000'], // fail if slow
+
     },
+    //add some stuff
+
+
 };
 
 export default function () {
