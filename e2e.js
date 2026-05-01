@@ -18,6 +18,9 @@ export const options = {
     ///alll are going good 
 
     // i jus added some loop 
+    //verfiy check
+    //git  format 
+    //the file will changes 
 };
 
 export default function () {
