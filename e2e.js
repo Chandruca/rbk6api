@@ -2,7 +2,7 @@ import http from 'k6/http';
 import { check, sleep, group } from 'k6';
 
 
-// const BASE_URL = 'https://api.rosterbites.ca';
+const BASE_URL = 'https://api.rosterbites.ca';
 const USERNAME = 'chandru61236@gmail.com';
 const PASSWORD = 'Chandru@12345';
 
